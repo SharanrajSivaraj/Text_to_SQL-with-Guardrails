@@ -1,0 +1,2 @@
+# Streamlit provides the local browser interface. SQLite and HTTP are Python built-ins.
+streamlit>=1.40,<2

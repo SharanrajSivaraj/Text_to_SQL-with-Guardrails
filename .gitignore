@@ -1,0 +1,15 @@
+# Local Python environment and interpreter cache files.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment overrides may contain machine-specific settings.
+.env
+
+# macOS metadata
+.DS_Store
+
+# Personal notes kept outside the published repository
+Prepare/
